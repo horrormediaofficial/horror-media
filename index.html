@@ -1,0 +1,459 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>HorrorMedia — Horror Movie Reviews, Ratings & Features</title>
+  <meta name="description" content="HorrorMedia — Honest horror movie reviews, spoiler-free film critiques, cult classic deep dives, and late-night recommendations." />
+  <meta property="og:title" content="HorrorMedia — Horror Movie Reviews" />
+  <meta property="og:description" content="Honest horror movie reviews, spoiler-free film critiques, cult classic deep dives, and late-night recommendations." />
+  <meta property="og:type" content="website" />
+  <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <!-- Sticky Editorial Header -->
+  <header class="site-header" id="siteHeader">
+    <div class="container header-inner">
+      <div class="header-left">
+        <button
+          id="mobileMenuBtn"
+          class="icon-btn mobile-only"
+          type="button"
+          aria-label="Toggle navigation menu"
+          aria-expanded="false"
+          aria-controls="mobileDrawer"
+        >
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <line x1="3" y1="6" x2="21" y2="6"></line>
+            <line x1="3" y1="12" x2="21" y2="12"></line>
+            <line x1="3" y1="18" x2="21" y2="18"></line>
+          </svg>
+        </button>
+
+        <a href="#" class="brand-link" id="brandLink" aria-label="HorrorMedia Home">
+          <span class="brand-mark" aria-hidden="true">HM</span>
+          <span class="brand-text-group">
+            <span class="brand-name" id="siteTitle">Horror<span class="brand-accent">Media</span></span>
+            <span class="brand-tagline" id="siteTagline">Horror Movie Reviews · Ratings · Features</span>
+          </span>
+        </a>
+      </div>
+
+      <!-- Desktop Category Nav -->
+      <nav class="main-nav desktop-only" aria-label="Post categories">
+        <ul id="categoryNavList" class="nav-list">
+          <li><button class="nav-pill active" data-category="all" type="button">All Reviews</button></li>
+        </ul>
+        <div id="navMoreWrap" class="nav-more-wrap hidden">
+          <button
+            id="navMoreBtn"
+            class="nav-pill nav-more-btn"
+            type="button"
+            aria-haspopup="true"
+            aria-expanded="false"
+            aria-controls="navMoreMenu"
+          >More &#9662;</button>
+          <ul id="navMoreMenu" class="nav-more-menu hidden" role="menu"></ul>
+        </div>
+      </nav>
+
+      <!-- Search & Theme Controls -->
+      <div class="header-actions">
+        <div class="search-box desktop-search" role="search">
+          <svg class="search-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="11" cy="11" r="8"></circle>
+            <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+          </svg>
+          <input
+            id="searchInput"
+            type="search"
+            placeholder="Search reviews…"
+            aria-label="Search horror movie reviews"
+            autocomplete="off"
+          />
+          <kbd class="search-kbd" id="searchKbdHint" aria-hidden="true">/</kbd>
+          <button id="clearSearchBtn" class="clear-search-btn hidden" type="button" aria-label="Clear search">
+            &times;
+          </button>
+        </div>
+
+        <button
+          id="mobileSearchToggleBtn"
+          class="icon-btn mobile-search-toggle"
+          type="button"
+          aria-label="Toggle search bar"
+          aria-expanded="false"
+          aria-controls="mobileSearchBar"
+        >
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="11" cy="11" r="8"></circle>
+            <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+          </svg>
+        </button>
+
+        <button
+          id="themeToggleBtn"
+          class="icon-btn"
+          type="button"
+          aria-label="Switch color theme"
+          title="Toggle Dark / Light mode"
+        >
+          <svg class="theme-icon-sun" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="5"></circle>
+            <line x1="12" y1="1" x2="12" y2="3"></line>
+            <line x1="12" y1="21" x2="12" y2="23"></line>
+            <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+            <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+            <line x1="1" y1="12" x2="3" y2="12"></line>
+            <line x1="21" y1="12" x2="23" y2="12"></line>
+            <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+            <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+          </svg>
+          <svg class="theme-icon-moon" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- Expandable Mobile Search Bar -->
+    <div id="mobileSearchBar" class="mobile-search-bar hidden" role="search">
+      <div class="container">
+        <div class="search-box mobile-search-box">
+          <svg class="search-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="11" cy="11" r="8"></circle>
+            <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+          </svg>
+          <input
+            id="mobileSearchInput"
+            type="search"
+            placeholder="Search movie reviews, titles, genres…"
+            aria-label="Search movie reviews"
+            autocomplete="off"
+          />
+          <button id="mobileClearSearchBtn" class="clear-search-btn hidden" type="button" aria-label="Clear search">
+            &times;
+          </button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Side Panel Navigation -->
+  <div id="mobileDrawerBackdrop" class="side-panel-backdrop hidden" aria-hidden="true"></div>
+  <aside
+    id="mobileDrawer"
+    class="mobile-side-panel"
+    aria-label="Mobile navigation menu"
+    aria-hidden="true"
+  >
+    <div class="side-panel-header">
+      <div class="brand-link">
+        <span class="brand-mark small" aria-hidden="true">HM</span>
+        <span class="side-panel-brand" id="sidePanelBrandName">HorrorMedia</span>
+      </div>
+      <button id="closeSidePanelBtn" class="icon-btn" type="button" aria-label="Close navigation menu">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <line x1="18" y1="6" x2="6" y2="18"></line>
+          <line x1="6" y1="6" x2="18" y2="18"></line>
+        </svg>
+      </button>
+    </div>
+
+    <div class="side-panel-body">
+      <p class="mobile-drawer-label">Menu &amp; Categories</p>
+      <ul id="mobileCategoryNavList" class="side-panel-nav-list">
+        <li><button class="side-panel-item active" data-category="all" type="button"><span>All Reviews</span></button></li>
+      </ul>
+    </div>
+
+    <div class="side-panel-footer">
+      <button id="sidePanelThemeBtn" class="btn btn-outline side-panel-theme-btn" type="button">
+        <span>Switch Theme</span>
+      </button>
+    </div>
+  </aside>
+
+  <!-- Main Content -->
+  <main id="main-content" class="main-content">
+    <div class="container">
+      <!-- Status / Error / Empty Banner -->
+      <div id="statusBanner" class="status-banner hidden" role="status" aria-live="polite"></div>
+
+      <!-- Hero Spotlight Section (CoveredGeekly-inspired featured block) -->
+      <section id="heroSection" class="hero-section" aria-label="Featured Story">
+        <div class="hero-grid" id="heroContainer">
+          <!-- Skeleton while loading -->
+          <div class="hero-spotlight skeleton-card">
+            <div class="skeleton-img"></div>
+            <div class="skeleton-body">
+              <div class="skeleton-line short"></div>
+              <div class="skeleton-line title"></div>
+              <div class="skeleton-line"></div>
+              <div class="skeleton-line"></div>
+            </div>
+          </div>
+          <div class="hero-highlights">
+            <div class="highlight-card skeleton-card"><div class="skeleton-line"></div><div class="skeleton-line short"></div></div>
+            <div class="highlight-card skeleton-card"><div class="skeleton-line"></div><div class="skeleton-line short"></div></div>
+            <div class="highlight-card skeleton-card"><div class="skeleton-line"></div><div class="skeleton-line short"></div></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Editorial Feed + Sidebar Layout -->
+      <section class="feed-layout" aria-label="Latest Posts">
+        <div class="feed-main">
+          <div class="section-header">
+            <div class="section-title-group">
+              <span class="section-accent-bar" aria-hidden="true"></span>
+              <h1 id="feedHeading" class="section-heading">Latest Reviews</h1>
+              <button
+                id="activeFilterBadge"
+                class="filter-badge hidden"
+                type="button"
+                title="Clear active filter"
+                aria-label="Clear active filter"
+              ></button>
+            </div>
+
+            <div class="feed-controls">
+              <div class="view-toggle" role="group" aria-label="Layout view">
+                <button
+                  id="viewModeGridBtn"
+                  class="view-toggle-btn active"
+                  type="button"
+                  data-view="grid"
+                  aria-label="Grid view"
+                  aria-pressed="true"
+                  title="Grid view"
+                >
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <rect x="3" y="3" width="7" height="7"></rect>
+                    <rect x="14" y="3" width="7" height="7"></rect>
+                    <rect x="14" y="14" width="7" height="7"></rect>
+                    <rect x="3" y="14" width="7" height="7"></rect>
+                  </svg>
+                </button>
+                <button
+                  id="viewModeListBtn"
+                  class="view-toggle-btn"
+                  type="button"
+                  data-view="list"
+                  aria-label="List view"
+                  aria-pressed="false"
+                  title="Editorial list view"
+                >
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <line x1="8" y1="6" x2="21" y2="6"></line>
+                    <line x1="8" y1="12" x2="21" y2="12"></line>
+                    <line x1="8" y1="18" x2="21" y2="18"></line>
+                    <line x1="3" y1="6" x2="3.01" y2="6"></line>
+                    <line x1="3" y1="12" x2="3.01" y2="12"></line>
+                    <line x1="3" y1="18" x2="3.01" y2="18"></line>
+                  </svg>
+                </button>
+              </div>
+
+              <label for="yearFilterSelect" class="sr-only">Filter by year</label>
+              <select id="yearFilterSelect" class="sort-select hidden" aria-label="Filter reviews by year">
+                <option value="all">All Years</option>
+              </select>
+
+              <label for="sortSelect" class="sr-only">Sort posts</label>
+              <select id="sortSelect" class="sort-select" aria-label="Sort posts">
+                <option value="newest">Newest First</option>
+                <option value="oldest">Oldest First</option>
+                <option value="title-asc">Title (A–Z)</option>
+                <option value="title-desc">Title (Z–A)</option>
+              </select>
+            </div>
+          </div>
+
+          <p id="catalogSummary" class="catalog-summary hidden"></p>
+
+          <div id="postsGrid" class="posts-grid">
+            <!-- Initial skeleton cards -->
+            <article class="post-card skeleton-card"><div class="skeleton-img"></div><div class="skeleton-body"><div class="skeleton-line short"></div><div class="skeleton-line title"></div><div class="skeleton-line"></div></div></article>
+            <article class="post-card skeleton-card"><div class="skeleton-img"></div><div class="skeleton-body"><div class="skeleton-line short"></div><div class="skeleton-line title"></div><div class="skeleton-line"></div></div></article>
+            <article class="post-card skeleton-card"><div class="skeleton-img"></div><div class="skeleton-body"><div class="skeleton-line short"></div><div class="skeleton-line title"></div><div class="skeleton-line"></div></div></article>
+          </div>
+
+          <div id="emptyState" class="empty-state hidden">
+            <div class="empty-icon" aria-hidden="true">🎬</div>
+            <h2 id="emptyStateTitle">No matching posts found</h2>
+            <p id="emptyStateText">Try clearing your search or selecting another category.</p>
+            <button id="resetFiltersBtn" class="btn btn-primary" type="button">Reset Filters</button>
+          </div>
+
+          <nav id="paginationBar" class="pagination-bar hidden" aria-label="Reviews pagination"></nav>
+        </div>
+
+        <!-- Editorial Sidebar -->
+        <aside class="feed-sidebar" aria-label="Editorial Sidebar">
+          <div class="sidebar-widget">
+            <div class="widget-header">
+              <span class="section-accent-bar" aria-hidden="true"></span>
+              <h2 class="widget-title">Recent Highlights</h2>
+            </div>
+            <ul id="recentSidebarList" class="recent-list"></ul>
+          </div>
+
+          <div class="sidebar-widget">
+            <div class="widget-header">
+              <span class="section-accent-bar" aria-hidden="true"></span>
+              <h2 class="widget-title">Categories</h2>
+            </div>
+            <div id="sidebarTags" class="tag-cloud"></div>
+            <button id="toggleSidebarTagsBtn" class="sidebar-expand-btn hidden" type="button">Show all categories</button>
+          </div>
+
+          <div id="popularTagsWidget" class="sidebar-widget hidden">
+            <div class="widget-header">
+              <span class="section-accent-bar" aria-hidden="true"></span>
+              <h2 class="widget-title">Popular Tags</h2>
+            </div>
+            <div id="sidebarTagCloud" class="tag-cloud"></div>
+          </div>
+
+          <div class="sidebar-widget about-widget">
+            <div class="widget-header">
+              <span class="section-accent-bar" aria-hidden="true"></span>
+              <h2 class="widget-title">About <span id="aboutSiteName">HorrorMedia</span></h2>
+            </div>
+            <p id="aboutSiteText" class="about-text">
+              Your home for honest horror movie reviews, spoiler-free film critiques, cult classic deep dives, and late-night recommendations.
+            </p>
+            <div id="sidebarSocials" class="social-links hidden"></div>
+          </div>
+        </aside>
+      </section>
+    </div>
+  </main>
+
+  <!-- Full Post Reader Modal -->
+  <div
+    id="postModal"
+    class="modal-backdrop hidden"
+    role="dialog"
+    aria-modal="true"
+    aria-labelledby="modalTitle"
+  >
+    <div class="modal-dialog" role="document">
+      <div class="modal-topbar">
+        <div class="modal-meta-pills">
+          <span id="modalCategory" class="category-badge">Review</span>
+          <span id="modalRatingPill" class="rating-badge hidden"></span>
+          <span id="modalDate" class="modal-date"></span>
+        </div>
+        <div class="modal-topbar-actions">
+          <button id="copyPostLinkBtn" class="btn btn-ghost btn-sm" type="button" title="Copy direct link to post">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path>
+              <path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path>
+            </svg>
+            <span id="copyLinkText">Share</span>
+          </button>
+          <button id="closeModalBtn" class="icon-btn modal-close-btn" type="button" aria-label="Close post reader">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <line x1="18" y1="6" x2="6" y2="18"></line>
+              <line x1="6" y1="6" x2="18" y2="18"></line>
+            </svg>
+          </button>
+        </div>
+      </div>
+
+      <div class="modal-read-progress-track" aria-hidden="true">
+        <div id="modalReadProgress" class="modal-read-progress-bar"></div>
+      </div>
+
+      <article class="modal-body" id="modalBody">
+        <figure class="modal-figure" id="modalFigure">
+          <img id="modalImage" src="" alt="" loading="eager" title="Click to zoom image" />
+          <span class="modal-zoom-hint" aria-hidden="true">Click to zoom</span>
+        </figure>
+
+        <header class="modal-article-header">
+          <h2 id="modalTitle" class="modal-title"></h2>
+        </header>
+
+        <div id="modalDescription" class="modal-description"></div>
+
+        <div id="modalTagsRow" class="modal-tags-row hidden"></div>
+
+        <section id="modalRelatedSection" class="modal-related-section hidden" aria-label="Related Reviews">
+          <h3 id="modalRelatedHeading" class="modal-related-heading">More Like This</h3>
+          <div id="modalRelatedGrid" class="modal-related-grid"></div>
+        </section>
+      </article>
+
+      <footer class="modal-footer">
+        <button id="prevPostBtn" class="btn btn-outline btn-sm" type="button">&larr; Previous</button>
+        <span id="modalPosition" class="modal-position">1 / 1</span>
+        <button id="nextPostBtn" class="btn btn-outline btn-sm" type="button">Next &rarr;</button>
+      </footer>
+    </div>
+  </div>
+
+  <!-- Fullscreen Image Lightbox -->
+  <div
+    id="imageLightbox"
+    class="image-lightbox hidden"
+    role="dialog"
+    aria-modal="true"
+    aria-label="Zoomed image view"
+  >
+    <button id="closeLightboxBtn" class="icon-btn lightbox-close-btn" type="button" aria-label="Close zoomed image">
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <line x1="18" y1="6" x2="6" y2="18"></line>
+        <line x1="6" y1="6" x2="18" y2="18"></line>
+      </svg>
+    </button>
+    <img id="lightboxImage" src="" alt="" />
+  </div>
+
+  <!-- Toast Notification -->
+  <div id="toastRegion" class="toast-region" role="status" aria-live="polite" aria-atomic="true"></div>
+
+  <!-- Floating Back to Top -->
+  <button id="floatingTopBtn" class="floating-top-btn hidden" type="button" aria-label="Scroll back to top" title="Back to top">
+    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <polyline points="18 15 12 9 6 15"></polyline>
+    </svg>
+  </button>
+
+  <!-- Site Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <span class="brand-mark small" aria-hidden="true">HM</span>
+          <div>
+            <strong id="footerBrandName" class="footer-title">HorrorMedia</strong>
+            <p class="footer-copy" id="footerDescription">
+              Honest horror movie reviews, cult cinema spotlights, and late-night recommendations.
+            </p>
+          </div>
+        </div>
+
+        <nav class="footer-nav" id="footerCategoryLinks" aria-label="Footer categories"></nav>
+      </div>
+
+      <div class="footer-bottom">
+        <p class="footer-copyright" id="footerCopyright">&copy; 2026 HorrorMedia. All rights reserved.</p>
+        <a href="#top" id="backToTopBtn" class="btn btn-ghost btn-sm">Back to top &uarr;</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/config.js"></script>
+  <script src="js/postLoader.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

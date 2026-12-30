@@ -1,0 +1,72 @@
+{
+  "generatedAt": "2026-12-15T16:44:36.303Z",
+  "count": 5,
+  "posts": [
+    {
+      "slug": "midnight-screening-notes",
+      "image": "Image/midnight-screening-notes.jpeg",
+      "text": "Description/midnight-screening-notes.txt",
+      "date": "2026-12-15T16:18:41.372Z",
+      "title": "Midnight Screening Notes",
+      "category": "Reviews",
+      "featured": false,
+      "readTime": "1 min read",
+      "excerpt": "Late-night rep screenings have quietly become the heartbeat of genre fandom. Packed independent theaters, 35mm trailers before the feature, and an audience cheering at practical transformations remind us why horror was…"
+    },
+    {
+      "slug": "nosferatu-gothic-review",
+      "image": "Image/nosferatu-gothic-review.jpg",
+      "text": "Description/nosferatu-gothic-review.txt",
+      "date": "2026-12-14T00:00:00.000Z",
+      "title": "Nosferatu (2024) — Gothic Shadow & Dread Revisited",
+      "category": "Reviews",
+      "featured": true,
+      "readTime": "1 min read",
+      "excerpt": "Robert Eggers returns to the silent-era classic with an obsessive eye for candlelit compositions, winter-choked streets, and creeping psychological dread. Every frame feels etched onto silver halide film, balancing…",
+      "rating": "4.5/5",
+      "tags": [
+        "Gothic",
+        "Folk Horror",
+        "35mm"
+      ]
+    },
+    {
+      "slug": "practical-effects-feature",
+      "image": "Image/practical-effects-feature.png",
+      "text": "Description/practical-effects-feature.txt",
+      "date": "2026-12-11T00:00:00.000Z",
+      "title": "Why Practical Creature Effects Still Outlast CGI",
+      "category": "Features",
+      "featured": false,
+      "readTime": "1 min read",
+      "excerpt": "Decades after animatronics, latex prosthetics, and Karo-syrup gore defined midnight cinema, audiences still recoil harder at things that physically occupy space on set. When an actor reacts to real slime, weight, and…"
+    },
+    {
+      "slug": "analog-horror-rankings",
+      "image": "Image/analog-horror-rankings.png",
+      "text": "Description/analog-horror-rankings.txt",
+      "date": "2026-12-08T00:00:00.000Z",
+      "title": "Top 5 Analog Horror Series Pushing Indie Storytelling",
+      "category": "Rankings",
+      "featured": false,
+      "readTime": "1 min read",
+      "excerpt": "Born out of VHS static, public-access broadcast hijacks, and cryptic government training tapes, analog horror has evolved from internet creepypasta into a legitimate independent movement. What makes these micro-budget…",
+      "tags": [
+        "Analog Horror",
+        "Indie",
+        "VHS"
+      ]
+    },
+    {
+      "slug": "horror-soundtracks-essay",
+      "image": "Image/horror-soundtracks-essay.jpg",
+      "text": "Description/horror-soundtracks-essay.txt",
+      "date": "2026-12-04T00:00:00.000Z",
+      "title": "Behind the Score: How Brass & Bowed Metals Create Terror",
+      "category": "Soundtracks",
+      "featured": false,
+      "readTime": "1 min read",
+      "excerpt": "Before a single monster steps into frame, the soundtrack has already told your nervous system something is wrong. Contemporary horror composers are trading traditional orchestral stings for detuned cello harmonics,…"
+    }
+  ]
+}
